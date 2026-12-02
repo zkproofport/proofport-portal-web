@@ -38,7 +38,7 @@ export default function Developers() {
         </div>
         <div className={styles.hubNote}><p>Support, trust assumptions, and setup instructions live with the code.</p><ResourceLink href={resources.web}>Browser SDK documentation</ResourceLink></div>
       </main>
-      <footer className={`${styles.footer} ${styles.docsFooter}`}><div className={`${styles.container} ${styles.footerBottom}`}><nav aria-label="Footer navigation"><Link href="/">ZKProofport home</Link><Link href="/brand">Brand kit</Link></nav><ResourceLink href="https://masselabs.com">Built by Masse Labs</ResourceLink></div></footer>
+      <footer className={`${styles.footer} ${styles.docsFooter}`}><div className={`${styles.container} ${styles.footerBottom}`}><nav aria-label="Footer navigation"><Link href="/">ZKProofport home</Link><Link href="/brand">Brand kit</Link><Link href="/privacy">Privacy</Link><Link href="/terms">Terms</Link></nav><ResourceLink href="https://masselabs.com">Built by Masse Labs</ResourceLink></div></footer>
     </div>
   );
 }

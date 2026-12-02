@@ -1,0 +1,26 @@
+/* Privacy policy and terms of service. Long-form reading on the site's dark theme. */
+.legal { width: min(880px, calc(100% - 2 * var(--page-gutter))); margin-inline: auto; padding: 72px 0 120px; font-size: 1.7rem; line-height: 1.8; word-break: keep-all; overflow-wrap: anywhere; }
+.legal h1 { font-size: clamp(3.2rem, 5vw, 4.4rem); line-height: 1.2; margin-bottom: 12px; }
+.legal h2 { font-size: 2.3rem; line-height: 1.4; margin: 56px 0 14px; padding-top: 24px; border-top: 1px solid var(--line); }
+.legal h3 { font-size: 1.9rem; margin: 28px 0 10px; color: var(--gold-light); }
+.legal p, .legal li { color: #d9dfe5; }
+.legal p + p { margin-top: 12px; }
+.legal ul, .legal ol { padding-left: 24px; margin: 10px 0; }
+.legal ul { list-style: disc; }
+.legal ol { list-style: decimal; }
+.legal li { margin: 6px 0; }
+.legal strong { color: var(--paper); }
+.legal a { color: var(--gold-light); text-decoration: underline; text-decoration-color: var(--gold-line); text-underline-offset: 4px; }
+.meta { color: var(--muted); font-size: 1.5rem; margin-bottom: 32px; }
+.langs { display: flex; gap: 16px; font-size: 1.5rem; margin-bottom: 28px; }
+.langs [aria-current="page"] { color: var(--paper); font-weight: 700; text-decoration: none; }
+.summary { border: 1px solid var(--gold-line); border-radius: 12px; padding: 20px 24px; background: var(--layer); margin: 8px 0 40px; }
+.summary h2 { margin: 0 0 8px; padding: 0; border: 0; font-size: 1.9rem; }
+.tableWrap { overflow-x: auto; margin: 12px 0 20px; }
+.legal table { width: 100%; border-collapse: collapse; font-size: 1.55rem; line-height: 1.65; }
+.legal table:has(thead) { min-width: 560px; }
+.legal th, .legal td { border: 1px solid var(--line); padding: 10px 14px; text-align: left; vertical-align: top; }
+.legal th { background: var(--layer); color: var(--paper); font-weight: 700; white-space: nowrap; }
+.note { color: var(--muted); font-size: 1.5rem; }
+.toc { columns: 2; column-gap: 40px; font-size: 1.6rem; }
+@media (max-width: 720px) { .toc { columns: 1; } .legal { padding-top: 48px; font-size: 1.6rem; } }

@@ -103,7 +103,7 @@ export default function Landing() {
         <div className={`${styles.container} ${styles.footerBottom}`}>
           <Link className={styles.brand} href="/" aria-label="ZKProofport home"><BrandMark size={32} /><BrandWordmark /></Link>
           <a href="https://masselabs.com" target="_blank" rel="noopener noreferrer">Built by Masse Labs</a>
-          <nav aria-label="Footer navigation"><a href="https://masselabs.com/#team" target="_blank" rel="noopener noreferrer">Team</a><Link href="/brand">Brand kit</Link><a href="https://x.com/zkproofport" target="_blank" rel="noopener noreferrer">X</a></nav>
+          <nav aria-label="Footer navigation"><a href="https://masselabs.com/#team" target="_blank" rel="noopener noreferrer">Team</a><Link href="/brand">Brand kit</Link><a href="https://x.com/zkproofport" target="_blank" rel="noopener noreferrer">X</a><Link href="/privacy">Privacy</Link><Link href="/terms">Terms</Link></nav>
           <span className={styles.copyright}>© {new Date().getFullYear()} ZKProofport</span>
         </div>
       </footer>
